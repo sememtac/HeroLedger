@@ -6,7 +6,7 @@ WoW addons can't use the internet, so nothing is sent anywhere unless you paste 
 
 ## Install
 
-- **CurseForge app:** search for *HeroLedger* with *World of Warcraft: Forever* selected.
+- **CurseForge app:** search for *Hero Ledger* with *World of Warcraft: Forever* selected, or open [its CurseForge page](https://www.curseforge.com/wow/addons/hero-ledger).
 - **Manually:** download `HeroLedger-<version>-forever.zip` from the [latest release](https://github.com/sememtac/HeroLedger/releases/latest) and extract it into `World of Warcraft\_forever_\Interface\AddOns\`, so you end up with `...\AddOns\HeroLedger\HeroLedger.toc`.
 
 Then restart the game. A `/reload` isn't enough for a newly installed addon.

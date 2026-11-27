@@ -6,7 +6,8 @@
 ## SavedVariables: HeroLedgerDB
 ## X-License: MIT
 ## X-Website: https://github.com/sememtac/HeroLedger
-## IconTexture: Interface\Icons\INV_Misc_Book_09
+## X-Curse-Project-ID: 1834726
+## IconTexture: Interface\AddOns\HeroLedger\media\icon
 
 Libs\LibStub\LibStub.lua
 Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml

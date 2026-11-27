@@ -5,7 +5,7 @@ The plain fields to copy into the project's settings. The description is rich te
 
 ## Name
 
-HeroLedger
+Hero Ledger (project 1834726, https://www.curseforge.com/wow/addons/hero-ledger)
 
 ## Summary
 
@@ -31,5 +31,6 @@ MIT. The libraries in `Libs/` (LibStub, CallbackHandler, LibDataBroker, LibDBIco
 
 ## Images
 
-- Logo / avatar: `media/listing/logo-512.png`
+- Logo / avatar: `media/listing/logo-512.png` (from `icon.png`, the source art ChatGPT made; `media/icon.tga` is
+  the in-game icon, 128x128)
 - Screenshots: `media/listing/01-export-window.png` (the export window, 1309x1018, 0.6 MB)
