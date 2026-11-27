@@ -1,0 +1,19 @@
+## Interface: 16001
+## Title: HeroLedger
+## Notes: Writes down everything about your character (stats, gear, talents, quests, bags, bank) and exports it with instructions for any AI. Minimap button or /heroledger export.
+## Author: Catmemes
+## Version: @project-version@
+## SavedVariables: HeroLedgerDB
+## X-License: MIT
+## X-Website: https://github.com/sememtac/HeroLedger
+## IconTexture: Interface\Icons\INV_Misc_Book_09
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.xml
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\lib.xml
+
+HeroLedger.lua
+Prompt.lua
+Export.lua
+Window.lua

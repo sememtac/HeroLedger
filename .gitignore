@@ -1,0 +1,15 @@
+# Too big for git: the demo video and release zips stay local (everything else in media/ is committed).
+media/**/*.mp4
+media/**/*.mov
+media/**/*.mkv
+media/**/*.zip
+
+# Kept local, read by path: full exports of the author's character (name, realm, gold, bags, bank), and the
+# original export-window screenshot (01-export-window.png is its committed copy).
+media/listing/example-export*.md
+media/listing/export-window.png
+
+# The packager's local output, Python caches and virtual environments
+.release/
+__pycache__/
+.venv/

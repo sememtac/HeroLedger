@@ -1,0 +1,9 @@
+package-as: HeroLedger
+
+manual-changelog: CHANGELOG.md
+
+# AI-GUIDE.md and Prompt.lua ship on purpose: the README sends AI agents to read them in the installed addon folder.
+ignore:
+  - README.md
+  - tests
+  - media/listing
