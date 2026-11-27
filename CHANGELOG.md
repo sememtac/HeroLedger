@@ -7,7 +7,7 @@
   to chase next.
 - The minimap button (also in the minimap's addon list) or `/heroledger export` opens a window with the
   whole export already selected: press Ctrl+C and paste it into ChatGPT, Claude, Gemini or any chat AI.
-  The instructions for the AI come with it. The window shows how big it is, usually 20 to 40 KB.
+  The instructions for the AI come with it. The window shows how big it is, usually 20 to 50 KB.
 - AI agents (Claude Code, Codex, Cursor and others) can read the saved file directly: AI-GUIDE.md in the
   addon folder tells them where it is and what each field means.
 - Worked out for you, so the AI doesn't guess: what each wearable item in your bags, bank and quest rewards

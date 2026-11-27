@@ -1,0 +1,48 @@
+<p><img src="https://raw.githubusercontent.com/sememtac/HeroLedger/main/media/listing/01-export-window.png" alt="HeroLedger's export window" width="1309" height="1018" /></p>
+
+<p><strong>Writes down everything about your character and hands it to any AI, with instructions.</strong> One click copies your stats, gear, talents, spells, quests, bags and bank as one document: paste it into ChatGPT, Claude, Gemini or any other AI and ask what to improve and what to chase next. The AI works from the game's real numbers instead of its memory of Classic, which matters on Forever, where talents, items and quests are different.</p>
+
+<h3>What it does</h3>
+<ul>
+<li><strong>Records the whole character:</strong> level, XP and rested XP, gold, zone, hearthstone, guild and time played; every stat on the character sheet; each gear slot with its stats, durability and tooltip text; every talent with its rank and description, and the loadout code; the spellbook; professions and weapon skills; reputation and currencies; the quest log with objectives and rewards; bags, bank, mail, buffs and totems.</li>
+<li><strong>Works out the exact answers itself:</strong> what each wearable item in your bags, bank or quest rewards would change compared with what you're wearing; which requirements an item fails (the game's red tooltip lines, such as "Wands" or "Requires Level 45"); the XP waiting in quests ready to hand in; your empty and weakest gear slots.</li>
+<li><strong>Comes with instructions for the AI:</strong> how Forever differs from Classic, to trust the data over its memory, and to start with a short "Do now" list, biggest impact first.</li>
+<li><strong>Keeps itself up to date:</strong> a snapshot at login, about 30 seconds after something changes (level, gear, quests, money, bags, talents, spells), and whenever you open the export. Every character gets its own entry.</li>
+</ul>
+
+<h3>How to use it</h3>
+<ul>
+<li><strong>Open the export:</strong> click the HeroLedger book on the minimap (it's also in the minimap's addon list), or type <code>/heroledger export</code>.</li>
+<li><strong>Copy it:</strong> everything is already selected, so press <strong>Ctrl+C</strong>. The window shows how big it is (about 50 KB for a level 60), which fits the free versions of the big AIs.</li>
+<li><strong>Paste it</strong> into a new chat with any AI. Long pastes usually turn into an attachment; that's fine.</li>
+<li><strong>Say what you want</strong>, for example: "Follow the instructions at the top of what I pasted. My goals: solo leveling to 60, my talent plan is ..."</li>
+</ul>
+<p>Open your bank and a mailbox now and then if you want them included: the game only lets addons read them while they're open.</p>
+
+<h3>With an AI agent</h3>
+<p>Agents that can read your files (Claude Code, Codex, Cursor and others) can read the saved data directly. Tell yours to read <code>AI-GUIDE.md</code> in your HeroLedger addon folder and look at your character. The game writes the file when you <code>/reload</code> or log out, so <code>/reload</code> before asking.</p>
+
+<h3>Commands</h3>
+<ul>
+<li><code>/heroledger export</code> opens the export window (same as the minimap button)</li>
+<li><code>/heroledger</code> takes a snapshot now (and asks the server for your <code>/played</code> time)</li>
+<li><code>/heroledger status</code> says when the last snapshot was taken, and anything that failed</li>
+<li><code>/heroledger path</code> says where the saved file is, for AI agents</li>
+<li><code>/heroledger minimap</code> hides or shows the minimap button</li>
+<li><code>/heroledger help</code> lists the commands</li>
+</ul>
+
+<h3>Good to know</h3>
+<ul>
+<li>Made for <strong>WoW: Forever</strong>. It's new and still growing: if something is missing or wrong in the export, say so on <a href="https://github.com/sememtac/HeroLedger/issues">GitHub</a>.</li>
+<li>Addons can't use the internet, so nothing is sent anywhere. Your data only leaves the game when you paste it somewhere yourself.</li>
+<li>The export contains your character's name, realm and guild, your gold and everything in your bags. It's up to you who you share it with.</li>
+<li>You need a keyboard for Ctrl+C; the export window isn't made for a controller.</li>
+<li>It only reads: it doesn't touch your action bars, targeting or the game's own windows.</li>
+<li>The minimap button uses LibDBIcon, LibDataBroker, CallbackHandler and LibStub, each under its own license.</li>
+</ul>
+
+<h3>Links</h3>
+<ul>
+<li>Source and issues: <a href="https://github.com/sememtac/HeroLedger">github.com/sememtac/HeroLedger</a></li>
+</ul>

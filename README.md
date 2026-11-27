@@ -14,7 +14,7 @@ Then restart the game. A `/reload` isn't enough for a newly installed addon.
 ## Use with a chat AI
 
 1. **Open the export.** Click the HeroLedger book on the minimap (it's also in the minimap's addon list), or type `/heroledger export`.
-2. **Copy it.** A window opens with everything already selected. Press **Ctrl+C**. The window shows how big it is, usually 20 to 40 KB, which fits the free versions of the big AIs.
+2. **Copy it.** A window opens with everything already selected. Press **Ctrl+C**. The window shows how big it is, usually 20 to 50 KB, which fits the free versions of the big AIs.
 3. **Paste it** into a new chat in ChatGPT, Claude.ai, Gemini or any other AI. Long pastes usually turn into an attachment; that's fine.
 4. **Tell it what you want**, for example: "Follow the instructions at the top of what I pasted. My goals: solo leveling to 60 as Elemental, my talent plan is ...".
 
